@@ -1,0 +1,40 @@
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.local/
+*.egg-info/
+build/
+dist/
+# Pesos descargados y datos de trabajo
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+uploads/
+outputs/
+runs/
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.dxf
+*.glb
+*.obj
+# Configuración local
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
